@@ -7,8 +7,6 @@
 
   🌐 **Live Website:** https://whycodehack.vercel.app/
 
-  💻 **Repository:** https://github.com/swathi-dot4/whycodehack
-
 </p>
 
 ---
@@ -180,14 +178,14 @@ The technology list reflects the repository's declared dependencies and project 
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/swathi-dot4/whycode4uhack.git
+
 ```
 
 **2. Navigate to the project directory**
 
 ```bash
 cd whycode4uhack
-```
+```https://github.com/Abdul786-byte/CareBridge-AI-AI-that-brings-care-closer-to-your-home
 
 **3. Install dependencies**
 
@@ -281,17 +279,6 @@ The following materials will help evaluators understand the project:
 
 **Problem → Proposed Solution → Digital Token Management → Offline Synchronization → Technical Architecture → Social Impact → Future Scope**
 
-## 👩‍💻 Team
-
-**Project:** CareBridge AI
-
-**Hackathon:** WhyCode Hackathon
-
-**Repository:** [whycode4uhack](https://github.com/swathi-dot4/whycodehack)
-
-We are a team of passionate developers working towards making healthcare more accessible, transparent, and reliable through technology.
-
-*Add the names, roles, and contributions of all team members before final submission.*
 
 ## 🌉 CareBridge AI
 
