@@ -178,14 +178,14 @@ The technology list reflects the repository's declared dependencies and project 
 **1. Clone the repository**
 
 ```bash
-
+```https://github.com/Abdul786-byte/CareBridge-AI-AI-that-brings-care-closer-to-your-home
 ```
 
 **2. Navigate to the project directory**
 
 ```bash
 cd whycode4uhack
-```https://github.com/Abdul786-byte/CareBridge-AI-AI-that-brings-care-closer-to-your-home
+
 
 **3. Install dependencies**
 
